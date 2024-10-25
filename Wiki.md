@@ -25,3 +25,22 @@ https://www.transip.nl/blog/svg-icoon-vs-icon-font-vs-css-vs-png/#:~:text=Net%20
 
 **Dinsdag**
 
+Op de dinsdag zijn we verder gegaan met het herhalen van scope, pure en impure functies en import/export. Ik heb dit al eerder gehad bij project tech, dus ik heb hier niet zo veel van opgestoken en tijdens de uitleg alle opdrachten al gemaakt.
+
+
+**Vrijdag**
+
+Vrijdag is een beetje hetzelfde verhaal, de les begon met uitleg over modules, ik wist hier al van af dus ik heb de opdrachten tijdens de uitleg gemaakt. Daarna zijn we gaan zoeken naar een dataset waar we mee konden werken voor onze eindopdracht, ik wilde een dataset over muziek kiezen, omdat ik dat een leuk onderwerp vind. Mijn plan was om de streams/sales van twee nummers over een bepaalde tijdsperiode met elkaar te vergelijken om zo te kijken welke artiest beter is. Ik heb die dag niets kunnen vinden wat werkte: Spotify is meer voor persoonlijke informatie, billboard geeft alleen data van een week en geven geen streams. Het is erg lastig om een API te vinden die over een tijdsperiode aantal streams of sales bijhoud. Het meeste wat op RAPIDAPI stond was vooral voor het downloaden van muziek van verschillende services af.
+
+
+## Week 2
+
+**Maandag**
+
+Maandag zijn we verder gegaan met het zoeken naar een dataset die we konden gebruiken, ik heb het muziekthema nog een beetje geprobeerd maar op een gegeven moment zag ik in dat wat ik wilde doen niet mogelijk gaat kunnen zijn. Ik kwam daarna uit op een voetbal dataset, mijn idee daarbij was om het aantal goals van voetballers met elkaar te gaan vergelijken, maar dat was niet een statistiek die werd bijgehouden op de dataset. Ik had niet verwacht dat dat er niet op zou staan dus ik heb heel lang gezocht maar kon het uiteindelijk niet vinden.
+
+**Dinsdag**
+
+Op dinsdag is mijn zoektocht verder gegaan en ik kwam op een gegeven moment uit op een dataset van IMDB, dit is een site waar je een cijfer kunt geven aan films en series. Hier kwam ik eigenlijk al snel tot de conclusie dat het me leuk leek om te kijken welke film/serie het hoogste cijfer heeft in een bepaalde tijdperiode en om hier misschien een zoekfunctie aan toe te voegen om één film buiten de zoekresultaten te laten zien voor vergelijking.
+
+**Vrijdag**
