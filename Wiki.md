@@ -44,3 +44,13 @@ Maandag zijn we verder gegaan met het zoeken naar een dataset die we konden gebr
 Op dinsdag is mijn zoektocht verder gegaan en ik kwam op een gegeven moment uit op een dataset van IMDB, dit is een site waar je een cijfer kunt geven aan films en series. Hier kwam ik eigenlijk al snel tot de conclusie dat het me leuk leek om te kijken welke film/serie het hoogste cijfer heeft in een bepaalde tijdperiode en om hier misschien een zoekfunctie aan toe te voegen om één film buiten de zoekresultaten te laten zien voor vergelijking.
 
 **Vrijdag**
+
+
+## Week 5
+
+**Maandag**
+
+Op maandag zijn we vooral bezig geweest met het voorbereiden van de user tests, die zet ik hier in:
+
+> **Thinking aloud**
+> Ik probeer te laten zien dat er bepaalde tijdsperiodes zijn waarin betere films werden gemaakt dan andere periodes. Dat wil ik doen door de user zelf een tijdsperiode te laten kiezen en dan uit te vogelen wanneer goede films gemaakt zijn. Mijn visualisatie laat de 10 films met het hoogste cijfer zien van een jaar dat de gebruiker zelf kan bepalen. Hierdoor kun je zien welke films het beste waren in welk jaar
